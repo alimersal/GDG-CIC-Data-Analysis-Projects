@@ -4,10 +4,10 @@
 <img src="./assets/header-v3.svg" width="100%" alt="Task 4 | Data Modelling & Business Analysis Header"/>
 
 <!-- Animated Highlights Ticker -->
-<img src="./assets/typing-v2.svg" width="820" alt="Project Highlights"/>
+<img src="./assets/typing-v3.svg" width="100%" alt="Project Highlights"/>
 
 <!-- Animated Badges -->
-<img src="./assets/badges-v3.svg" width="820" alt="Project Badges"/>
+<img src="./assets/badges-v4.svg" width="100%" alt="Project Badges"/>
 
 </div>
 

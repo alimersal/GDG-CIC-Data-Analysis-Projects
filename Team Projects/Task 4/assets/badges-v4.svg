@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 108" width="100%" height="108" role="img" aria-label="Project Badges">
+  <defs>
+    <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#15803d"/>
+      <stop offset="100%" stop-color="#22c55e"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0369a1"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="g3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#b45309"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+    <linearGradient id="g4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6d28d9"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+    <linearGradient id="g5" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f766e"/>
+      <stop offset="100%" stop-color="#2dd4bf"/>
+    </linearGradient>
+    <linearGradient id="g6" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#be123c"/>
+      <stop offset="100%" stop-color="#fb7185"/>
+    </linearGradient>
+    <linearGradient id="g7" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#047857"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <linearGradient id="g8" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4338ca"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .label {
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      font-weight: 600;
+      letter-spacing: 0.4px;
+    }
+    .b1 { animation: popIn 0.45s ease-out 0.05s both; }
+    .b2 { animation: popIn 0.45s ease-out 0.12s both; }
+    .b3 { animation: popIn 0.45s ease-out 0.19s both; }
+    .b4 { animation: popIn 0.45s ease-out 0.26s both; }
+    .b5 { animation: popIn 0.45s ease-out 0.33s both; }
+    .b6 { animation: popIn 0.45s ease-out 0.40s both; }
+    .b7 { animation: popIn 0.45s ease-out 0.47s both; }
+    .b8 { animation: popIn 0.45s ease-out 0.54s both; }
+
+    @keyframes popIn {
+      from { opacity: 0; transform: translateY(5px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+
+  <!-- ROW 1 (y=6, height=44, width=285, x=0, 305, 610, 915) -->
+  <!-- 1. Microsoft Excel -->
+  <g transform="translate(0, 6)">
+    <g class="b1">
+      <rect x="1" y="0" width="283" height="44" rx="11" fill="#0f172a" stroke="url(#g1)" stroke-width="1.5"/>
+      <rect x="1" y="0" width="46" height="44" rx="11" fill="url(#g1)"/>
+      <rect x="35" y="0" width="12" height="44" fill="url(#g1)"/>
+      <rect x="14" y="13" width="20" height="18" rx="2.5" fill="none" stroke="#ffffff" stroke-width="1.8"/>
+      <line x1="14" y1="19" x2="34" y2="19" stroke="#ffffff" stroke-width="1.5"/>
+      <line x1="21" y1="13" x2="21" y2="31" stroke="#ffffff" stroke-width="1.5"/>
+      <text x="165" y="22" text-anchor="middle" dominant-baseline="central" fill="#dcfce7" class="label">Microsoft Excel</text>
+    </g>
+  </g>
+
+  <!-- 2. Star Schema -->
+  <g transform="translate(305, 6)">
+    <g class="b2">
+      <rect x="1" y="0" width="283" height="44" rx="11" fill="#0f172a" stroke="url(#g2)" stroke-width="1.5"/>
+      <rect x="1" y="0" width="46" height="44" rx="11" fill="url(#g2)"/>
+      <rect x="35" y="0" width="12" height="44" fill="url(#g2)"/>
+      <polygon points="24,11.5 27.2,18 34.4,19 29.2,24 30.4,31.2 24,27.8 17.6,31.2 18.8,24 13.6,19 20.8,18" fill="#ffffff"/>
+      <text x="165" y="22" text-anchor="middle" dominant-baseline="central" fill="#e0f2fe" class="label">Star Schema</text>
+    </g>
+  </g>
+
+  <!-- 3. DAX & KPIs -->
+  <g transform="translate(610, 6)">
+    <g class="b3">
+      <rect x="1" y="0" width="283" height="44" rx="11" fill="#0f172a" stroke="url(#g3)" stroke-width="1.5"/>
+      <rect x="1" y="0" width="46" height="44" rx="11" fill="url(#g3)"/>
+      <rect x="35" y="0" width="12" height="44" fill="url(#g3)"/>
+      <rect x="14" y="23" width="4.5" height="8" rx="1" fill="#ffffff"/>
+      <rect x="21.5" y="17" width="4.5" height="14" rx="1" fill="#ffffff"/>
+      <rect x="29" y="13" width="4.5" height="18" rx="1" fill="#ffffff"/>
+      <text x="165" y="22" text-anchor="middle" dominant-baseline="central" fill="#fef3c7" class="label">DAX &amp; KPIs</text>
+    </g>
+  </g>
+
+  <!-- 4. Pivots & EDA -->
+  <g transform="translate(915, 6)">
+    <g class="b4">
+      <rect x="1" y="0" width="283" height="44" rx="11" fill="#0f172a" stroke="url(#g4)" stroke-width="1.5"/>
+      <rect x="1" y="0" width="46" height="44" rx="11" fill="url(#g4)"/>
+      <rect x="35" y="0" width="12" height="44" fill="url(#g4)"/>
+      <circle cx="18" cy="16.5" r="3" fill="#ffffff"/>
+      <circle cx="30" cy="16.5" r="3" fill="#ffffff"/>
+      <circle cx="24" cy="28" r="3" fill="#ffffff"/>
+      <line x1="19.5" y1="19" x2="22.8" y2="25.5" stroke="#ffffff" stroke-width="1.7"/>
+      <line x1="28.5" y1="19" x2="25.2" y2="25.5" stroke="#ffffff" stroke-width="1.7"/>
+      <text x="165" y="22" text-anchor="middle" dominant-baseline="central" fill="#ede9fe" class="label">Pivots &amp; EDA</text>
+    </g>
+  </g>
+
+  <!-- ROW 2 (y=60, height=44, width=285, x=0, 305, 610, 915) -->
+  <!-- 5. 29 Quality Checks -->
+  <g transform="translate(0, 60)">
+    <g class="b5">
+      <rect x="1" y="0" width="283" height="44" rx="11" fill="#0f172a" stroke="url(#g5)" stroke-width="1.5"/>
+      <rect x="1" y="0" width="46" height="44" rx="11" fill="url(#g5)"/>
+      <rect x="35" y="0" width="12" height="44" fill="url(#g5)"/>
+      <polyline points="15,22.5 21,28.5 33,16.5" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="165" y="22" text-anchor="middle" dominant-baseline="central" fill="#ccfbf1" class="label">29 Quality Checks</text>
+    </g>
+  </g>
+
+  <!-- 6. 192 Orders -->
+  <g transform="translate(305, 60)">
+    <g class="b6">
+      <rect x="1" y="0" width="283" height="44" rx="11" fill="#0f172a" stroke="url(#g6)" stroke-width="1.5"/>
+      <rect x="1" y="0" width="46" height="44" rx="11" fill="url(#g6)"/>
+      <rect x="35" y="0" width="12" height="44" fill="url(#g6)"/>
+      <rect x="16" y="13" width="16" height="18" rx="2.5" fill="none" stroke="#ffffff" stroke-width="1.8"/>
+      <line x1="20" y1="19" x2="28" y2="19" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round"/>
+      <line x1="20" y1="24" x2="28" y2="24" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round"/>
+      <text x="165" y="22" text-anchor="middle" dominant-baseline="central" fill="#ffe4e6" class="label">192 Orders</text>
+    </g>
+  </g>
+
+  <!-- 7. 28,370 EGP Sales -->
+  <g transform="translate(610, 60)">
+    <g class="b7">
+      <rect x="1" y="0" width="283" height="44" rx="11" fill="#0f172a" stroke="url(#g7)" stroke-width="1.5"/>
+      <rect x="1" y="0" width="46" height="44" rx="11" fill="url(#g7)"/>
+      <rect x="35" y="0" width="12" height="44" fill="url(#g7)"/>
+      <polyline points="14,28 20,22 25,25 33,16" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <polyline points="28,16 33,16 33,21" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="165" y="22" text-anchor="middle" dominant-baseline="central" fill="#d1fae5" class="label">28,370 EGP Sales</text>
+    </g>
+  </g>
+
+  <!-- 8. Team 6 -->
+  <g transform="translate(915, 60)">
+    <g class="b8">
+      <rect x="1" y="0" width="283" height="44" rx="11" fill="#0f172a" stroke="url(#g8)" stroke-width="1.5"/>
+      <rect x="1" y="0" width="46" height="44" rx="11" fill="url(#g8)"/>
+      <rect x="35" y="0" width="12" height="44" fill="url(#g8)"/>
+      <circle cx="21" cy="17.5" r="3.2" fill="#ffffff"/>
+      <path d="M15,29.5 C15,25.5 18,23.5 21,23.5 C24,23.5 27,25.5 27,29.5" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linecap="round"/>
+      <circle cx="29.5" cy="18.5" r="2.4" fill="#e0e7ff"/>
+      <path d="M27.5,24 C30.5,24 33,25.8 33,29.5" fill="none" stroke="#e0e7ff" stroke-width="1.7" stroke-linecap="round"/>
+      <text x="165" y="22" text-anchor="middle" dominant-baseline="central" fill="#e0e7ff" class="label">Team 6</text>
+    </g>
+  </g>
+</svg>
