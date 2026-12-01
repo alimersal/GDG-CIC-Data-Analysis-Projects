@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 310" width="820" height="310" role="img" aria-label="Star Schema Data Model Diagram">
+  <defs>
+    <linearGradient id="custHead" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0369a1"/>
+      <stop offset="100%" stop-color="#0ea5e9"/>
+    </linearGradient>
+    <linearGradient id="ordHead" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4338ca"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+    <linearGradient id="prodHead" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#047857"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .title { font-family: 'Segoe UI', Roboto, Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #ffffff; letter-spacing: 0.5px; }
+    .sub { font-family: 'Segoe UI', Roboto, Arial, sans-serif; font-size: 10px; font-weight: 600; fill: #e0f2fe; opacity: 0.9; }
+    .col { font-family: 'Segoe UI', Roboto, Arial, sans-serif; font-size: 11.5px; fill: #cbd5e1; }
+    .pk { font-family: 'Consolas', monospace; font-size: 10px; font-weight: 700; fill: #fbbf24; }
+    .fk { font-family: 'Consolas', monospace; font-size: 10px; font-weight: 700; fill: #38bdf8; }
+    .card { font-family: 'Segoe UI', Roboto, Arial, sans-serif; font-size: 11px; font-weight: 700; fill: #f8fafc; }
+    .flow { stroke-dasharray: 6 5; animation: dash 1.8s linear infinite; }
+    @keyframes dash {
+      to { stroke-dashoffset: -22; }
+    }
+  </style>
+
+  <!-- Canvas -->
+  <rect width="820" height="310" rx="14" fill="#0f172a" stroke="#1e293b" stroke-width="1.5"/>
+
+  <!-- Connectors -->
+  <!-- Customers (1) -> Orders (*) -->
+  <line x1="230" y1="128" x2="294" y2="128" stroke="#38bdf8" stroke-width="2" class="flow"/>
+  <rect x="244" y="114" width="36" height="22" rx="6" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1"/>
+  <text x="262" y="129" text-anchor="middle" class="card">1 : *</text>
+
+  <!-- Products (1) -> Orders (*) -->
+  <line x1="590" y1="128" x2="526" y2="128" stroke="#34d399" stroke-width="2" class="flow"/>
+  <rect x="540" y="114" width="36" height="22" rx="6" fill="#064e3b" stroke="#34d399" stroke-width="1"/>
+  <text x="558" y="129" text-anchor="middle" class="card">1 : *</text>
+
+  <!-- CUSTOMERS (Dimension) -->
+  <g transform="translate(24, 52)">
+    <rect width="206" height="176" rx="10" fill="#1e293b" stroke="#0ea5e9" stroke-width="1.4"/>
+    <path d="M0,10 Q0,0 10,0 L196,0 Q206,0 206,10 L206,40 L0,40 Z" fill="url(#custHead)"/>
+    <text x="14" y="20" class="title">CUSTOMERS</text>
+    <text x="14" y="34" class="sub">Dimension Table (18 rows)</text>
+
+    <text x="14" y="64" class="pk">PK</text><text x="38" y="64" class="col" font-weight="600" fill="#f8fafc">Customer ID</text>
+    <text x="14" y="88" class="col">Customer Name</text>
+    <text x="14" y="112" class="col">Customer Segment</text>
+    <text x="14" y="136" class="col">City</text>
+    <text x="14" y="160" class="col">Age</text>
+  </g>
+
+  <!-- ORDERS (Fact Table - Center) -->
+  <g transform="translate(294, 24)">
+    <rect width="232" height="262" rx="10" fill="#1e293b" stroke="#818cf8" stroke-width="1.8"/>
+    <path d="M0,10 Q0,0 10,0 L222,0 Q232,0 232,10 L232,42 L0,42 Z" fill="url(#ordHead)"/>
+    <text x="14" y="21" class="title">ORDERS</text>
+    <text x="14" y="35" class="sub">Fact Table (192 rows)</text>
+
+    <text x="14" y="66" class="pk">PK</text><text x="38" y="66" class="col" font-weight="600" fill="#f8fafc">Order ID</text>
+    <text x="14" y="90" class="col">Date</text>
+    <text x="14" y="114" class="fk">FK</text><text x="38" y="114" class="col" fill="#bae6fd">Customer ID</text>
+    <text x="14" y="138" class="fk">FK</text><text x="38" y="138" class="col" fill="#a7f3d0">Product ID</text>
+    <text x="14" y="162" class="col">Branch</text>
+    <text x="14" y="186" class="col">Quantity</text>
+    <text x="14" y="210" class="col">Unit Price (EGP)</text>
+    <text x="14" y="234" class="col">Order Value</text>
+  </g>
+
+  <!-- PRODUCTS (Dimension) -->
+  <g transform="translate(590, 52)">
+    <rect width="206" height="154" rx="10" fill="#1e293b" stroke="#10b981" stroke-width="1.4"/>
+    <path d="M0,10 Q0,0 10,0 L196,0 Q206,0 206,10 L206,40 L0,40 Z" fill="url(#prodHead)"/>
+    <text x="14" y="20" class="title">PRODUCTS</text>
+    <text x="14" y="34" class="sub">Dimension Table (16 rows)</text>
+
+    <text x="14" y="64" class="pk">PK</text><text x="38" y="64" class="col" font-weight="600" fill="#f8fafc">Product ID</text>
+    <text x="14" y="88" class="col">Product Name</text>
+    <text x="14" y="112" class="col">Category</text>
+    <text x="14" y="136" class="col">Price (EGP)</text>
+  </g>
+</svg>

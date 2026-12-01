@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 110" width="100%" height="110" role="img" aria-label="Project Footer">
+  <defs>
+    <linearGradient id="footGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="50%" stop-color="#1e3a8a"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <clipPath id="footClip">
+      <rect width="1200" height="110" rx="14" ry="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#footClip)">
+    <rect width="1200" height="110" fill="url(#footGrad)"/>
+    <path fill="#ffffff" fill-opacity="0.12">
+      <animate attributeName="d" dur="8s" repeatCount="indefinite"
+        values="M0,22 C300,4 600,36 900,18 C1050,8 1150,24 1200,18 L1200,0 L0,0 Z;
+                M0,16 C300,34 600,4 900,24 C1050,36 1150,12 1200,22 L1200,0 L0,0 Z;
+                M0,22 C300,4 600,36 900,18 C1050,8 1150,24 1200,18 L1200,0 L0,0 Z"/>
+    </path>
+    <text x="600" y="55" text-anchor="middle" dominant-baseline="central" fill="#e0f2fe" font-family="Segoe UI, -apple-system, Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" letter-spacing="1">
+      Team 6   •   Data Modelling &amp; Business Analysis   •   2026
+    </text>
+  </g>
+</svg>
