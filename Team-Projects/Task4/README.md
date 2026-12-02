@@ -30,7 +30,7 @@
 ## 📖 Project Overview
 
 This project presents an end-to-end **Data Modelling, Data Quality Auditing, Exploratory Data Analysis (EDA), and Business Intelligence** solution built in Microsoft Excel:  
-📄 **[`Task 4 - Data Modelling & Business Analysis.xlsx`](./Task%204%20-%20Data%20Modelling%20%26%20Business%20Analysis.xlsx)** &nbsp;|&nbsp; 🌐 **[View Online in Excel Viewer](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2Falimersal%2FGDG-CIC-Data-Analysis-Projects%2Fmaster%2FTeam%2520Projects%2FTask%25204%2FTask%25204%2520-%2520Data%2520Modelling%2520%2526%2520Business%2520Analysis.xlsx)**
+📄 **[`Task 4 - Data Modelling & Business Analysis.xlsx`](./Task%204%20-%20Data%20Modelling%20%26%20Business%20Analysis.xlsx)** &nbsp;|&nbsp; 🌐 **[View Online in Excel Viewer](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2Falimersal%2FGDG-CIC-Data-Analysis-Projects%2Fmaster%2FTeam-Projects%2FTask4%2FTask%204%20-%20Data%20Modelling%20%26%20Business%20Analysis.xlsx)**
 
 The dataset captures **192 transactions** across **3 branches** (`Cairo`, `Giza`, `Alexandria`), **18 customers**, and **16 café & bakery products** from **August to November 2026** — transforming raw operational records into a validated Star Schema, dynamic KPIs, Pivot Tables, and executive-ready insights.
 
@@ -175,7 +175,7 @@ A suite of **29 automated quality checks** was executed across `Orders`, `Custom
 
 ## 🚀 How to Explore the Project
 
-1. **View directly in browser:** Open the workbook via **[Microsoft Excel Online Viewer](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2Falimersal%2FGDG-CIC-Data-Analysis-Projects%2Fmaster%2FTeam%2520Projects%2FTask%25204%2FTask%25204%2520-%2520Data%2520Modelling%2520%2526%2520Business%2520Analysis.xlsx)** without downloading.
+1. **View directly in browser:** Open the workbook via **[Microsoft Excel Online Viewer](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2Falimersal%2FGDG-CIC-Data-Analysis-Projects%2Fmaster%2FTeam-Projects%2FTask4%2FTask%204%20-%20Data%20Modelling%20%26%20Business%20Analysis.xlsx)** without downloading.
 2. **Or open locally:** Download **[`Task 4 - Data Modelling & Business Analysis.xlsx`](./Task%204%20-%20Data%20Modelling%20%26%20Business%20Analysis.xlsx)** in **Microsoft Excel**.
 3. Use the interactive slicers and filters on the **`EDA`** and **`Pivots`** sheets to slice performance by Branch, Segment, Category, and Month.
 
