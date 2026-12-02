@@ -73,7 +73,7 @@ The workbook is organized into **9 structured sheets** across four analytical la
 The workbook implements a validated **Star Schema** with `Orders` as the central **Fact Table** linked to `Customers` and `Products` (**Dimension Tables**) via **One-to-Many (`1 : *`)** single-direction relationships (`0` orphan keys, `0` duplicate primary keys):
 
 <div align="center">
-  <img src="./assets/star-schema.svg" width="820" alt="Star Schema Data Model Diagram"/>
+  <img src="./assets/star-schema-v2.svg" width="100%" alt="Star Schema Data Model Diagram"/>
 </div>
 
 ---
@@ -83,7 +83,7 @@ The workbook implements a validated **Star Schema** with `Orders` as the central
 A suite of **29 automated quality checks** was executed across `Orders`, `Customers`, and `Products` to verify completeness, uniqueness, formatting, and referential integrity:
 
 <div align="center">
-  <img src="./assets/quality-checks.svg" width="820" alt="Data Quality Audit Summary"/>
+  <img src="./assets/quality-checks-v2.svg" width="100%" alt="Data Quality Audit Summary"/>
 </div>
 
 | Table | Total Checks | 🟢 Pass | 🟡 Review | 🔵 Info | Audit Summary |
