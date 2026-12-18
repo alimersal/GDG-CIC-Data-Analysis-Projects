@@ -1,0 +1,48 @@
+name: Restrict Collaborator Paths
+
+on:
+  pull_request:
+    branches:
+      - master
+      - main
+
+permissions:
+  pull-requests: read
+
+jobs:
+  check-paths:
+    name: Verify allowed paths
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check modified files
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const owner = 'alimersal';
+            const allowedPrefix = 'Team-Projects/';
+            const prAuthor = context.payload.pull_request.user.login;
+
+            if (prAuthor.toLowerCase() === owner.toLowerCase()) {
+              core.info(`PR author is repo owner (${prAuthor}). Skipping path restriction.`);
+              return;
+            }
+
+            const files = await github.paginate(github.rest.pulls.listFiles, {
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              pull_number: context.payload.pull_request.number,
+              per_page: 100
+            });
+
+            const disallowed = files
+              .map(f => f.filename)
+              .filter(name => !name.startsWith(allowedPrefix));
+
+            if (disallowed.length > 0) {
+              core.setFailed(
+                `User "${prAuthor}" is only allowed to modify files inside "${allowedPrefix}".\n` +
+                `Disallowed files:\n- ${disallowed.join('\n- ')}`
+              );
+            } else {
+              core.info(`All ${files.length} modified file(s) are inside "${allowedPrefix}".`);
+            }
